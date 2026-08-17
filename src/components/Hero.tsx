@@ -62,7 +62,7 @@ export function Hero() {
                   <div className="absolute -right-12 bottom-0 h-44 w-44 rounded-full bg-labea-sky/20 blur-3xl" aria-hidden="true" />
 
                   <div className="flex flex-col">
-                    <div className="relative min-h-[30rem] overflow-hidden bg-[#dff0f4]">
+                    <div className="relative aspect-[851/794] overflow-hidden bg-[#dff0f4] sm:aspect-auto sm:min-h-[30rem]">
                       <img
                         src={heroImage}
                         alt="Marca da LABEA com animais e bem-estar animal em destaque"

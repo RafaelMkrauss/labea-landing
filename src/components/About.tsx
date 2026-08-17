@@ -36,7 +36,7 @@ export function About() {
             <div className="relative overflow-hidden rounded-[2rem] bg-white/75 shadow-card backdrop-blur-sm">
               <div className="absolute inset-x-0 top-0 h-16 bg-labea-mist" aria-hidden="true" />
               <div className="flex flex-col">
-                <div className="relative min-h-[24rem] overflow-hidden bg-labea-mist">
+                <div className="relative aspect-[4/3] overflow-hidden bg-labea-mist lg:aspect-auto lg:min-h-[24rem]">
                   <img
                     src= {LABEAteam}
                     alt="Profissional de medicina veterinária com animal de companhia em atendimento"
