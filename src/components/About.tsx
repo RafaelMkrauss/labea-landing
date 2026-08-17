@@ -54,7 +54,7 @@ export function About() {
                     Ciência, acolhimento e responsabilidade.
                   </h3>
                   <p className="mx-auto mt-4 max-w-md text-base leading-7 text-labea-ink/75">
-                    A Liga é formada por diretoras de Marketing, Pesquisa, Eventos e a Presidência, que trabalham para manter o funcionamento e a qualidade da liga, contando também com a participação dos ligantes nas atividades e projetos desenvolvidos.
+                    Sob orientação da Professora Doutora Kássia Vieira, a Liga é formada por diretoras de Marketing, Pesquisa, Eventos e a Presidência, que trabalham para manter o funcionamento e a qualidade da liga, contando também com a participação dos ligantes nas atividades e projetos desenvolvidos. 
                   </p>
                 </div>
               </div>
