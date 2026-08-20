@@ -1,16 +1,17 @@
 import heroPhoto from './7A805575-C80F-48DB-8815-2EACAC4CD2AA.png'
-import sqrdLABE from './labea-sqrd.PNG'
+import sqrdLABE from './labea-sqrd.png'
 import babyLookFront from './1000225085.jpg'
 import babyLookBack from './1000225084.jpg'
-import bottomOne from './1786903627113.png'
-import bottomTwo from './1786904050056.png'
-import bottomThree from './1786904068563.png'
-import bottomFour from './1786904188564.png'
-import bottomFive from './1786904294588.png'
-import bottomSix from './1786904368529.png'
-import bottomSeven from './1786904660437.png'
+import bottomOne from './1786903627113.jpg'
+import bottomTwo from './1786904050056.jpg'
+import bottomThree from './1786904068563.jpg'
+import bottomFour from './1786904188564.jpg'
+import bottomFive from './1786904294588.jpg'
+import bottomSix from './1786904368529.jpg'
+import bottomSeven from './1786904660437.jpg'
 import imagempata from './pataproduto.jpg'
 import parceriaRyka from './parceiraRyka.jpg'
+import vetexlogo from './vetexlogo.jpg'
 
 export type NavItem = {
   label: string
@@ -33,6 +34,7 @@ export type Sponsor = {
   name: string
   category: string
   image?: string
+  instagramUrl?: string
   status?: 'active' | 'coming-soon'
 }
 
@@ -100,12 +102,15 @@ export const sponsors: Sponsor[] = [
     name: 'Ateliê RYKA confecções',
     category: '',
     image: parceriaRyka,
+    instagramUrl: 'https://www.instagram.com/atelie_ryka_confeccoes',
     status: 'active',
   },
   {
-    name: 'outro patrocinador',
-    category: 'Próximo parceiro',
-    status: 'coming-soon',
+    name: 'VETEX Laboratório Veterinário',
+    category: '',
+    image: vetexlogo,
+    instagramUrl: 'https://www.instagram.com/vetexlab?igsh=eWlvbDUxd2wyMjRv',
+    status: 'active',
   },
 ]
 
@@ -113,7 +118,6 @@ export const socialLinks = {
   instagram: 'https://www.instagram.com/labea_ucb/',
   whatsappBase: 'https://wa.me/556182308095',
   whatsappMessage: 'Olá! Gostaria de saber mais sobre a LABEA.',
-  instagramRyka: 'https://www.instagram.com/atelie_ryka_confeccoes'
 }
 
 export const researchDriveUrl = 'https://drive.google.com/drive/folders/1NWKMBjG05wZBSLvQ-aMy-v6jZnI-gzPK'

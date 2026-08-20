@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://liga-labea.vercel.app/sitemap.xml
