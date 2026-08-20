@@ -1,5 +1,5 @@
-import heroPhoto from './7A805575-C80F-48DB-8815-2EACAC4CD2AA.png'
-import sqrdLABE from './labea-sqrd.png'
+import labeaLogo from './labea-logo.png'
+import labeaLogoIconAsset from './labea-logo-icon.png'
 import babyLookFront from './1000225085.jpg'
 import babyLookBack from './1000225084.jpg'
 import bottomOne from './1786903627113.jpg'
@@ -32,7 +32,8 @@ export type Product = {
 
 export type Sponsor = {
   name: string
-  category: string
+  /** Rótulo opcional usado no card de parceiro "em breve". */
+  category?: string
   image?: string
   instagramUrl?: string
   status?: 'active' | 'coming-soon'
@@ -89,25 +90,21 @@ export const products: Product[] = [
   {
     name: 'Chaveiro Pata LABEA',
     price: 'R$ 10,00',
-    image:
-     imagempata ,
+    image: imagempata,
     description: 'Chaveiro artesanal em formato de pata com as cores da LABEA.',
     interestMessage: 'Olá! Tenho interesse no Chaveiro Pata LABEA.',
   },
-  
 ]
 
 export const sponsors: Sponsor[] = [
   {
     name: 'Ateliê RYKA confecções',
-    category: '',
     image: parceriaRyka,
     instagramUrl: 'https://www.instagram.com/atelie_ryka_confeccoes',
     status: 'active',
   },
   {
     name: 'VETEX Laboratório Veterinário',
-    category: '',
     image: vetexlogo,
     instagramUrl: 'https://www.instagram.com/vetexlab?igsh=eWlvbDUxd2wyMjRv',
     status: 'active',
@@ -123,5 +120,7 @@ export const socialLinks = {
 export const researchDriveUrl = 'https://drive.google.com/drive/folders/1NWKMBjG05wZBSLvQ-aMy-v6jZnI-gzPK'
 export const extensionDriveUrl = 'https://drive.google.com/drive/folders/1TixK9CzLWuQh7NqM8JSeytO9N7pxi9AB'
 
-export const heroImage = heroPhoto
-export const sqrdLABEA = sqrdLABE
+/** Logo em resolução maior, usada em destaque no Hero. */
+export const heroImage = labeaLogo
+/** Versão reduzida da mesma logo, para o ícone do cabeçalho. */
+export const labeaLogoIcon = labeaLogoIconAsset

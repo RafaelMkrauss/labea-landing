@@ -1,7 +1,7 @@
 type SectionHeadingProps = {
   eyebrow: string
   title: string
-  description: string
+  description?: string
   align?: 'left' | 'center'
   tone?: 'default' | 'subtle'
   href?: string
@@ -35,7 +35,9 @@ export function SectionHeading({ eyebrow, title, description, align = 'left', to
           title
         )}
       </h2>
-      <p className={`max-w-2xl text-base leading-7 ${descriptionClass}`}>{description}</p>
+      {description ? (
+        <p className={`max-w-2xl text-base leading-7 ${descriptionClass}`}>{description}</p>
+      ) : null}
     </div>
   )
 }

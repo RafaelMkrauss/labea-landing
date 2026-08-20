@@ -16,8 +16,6 @@ export function Hero() {
         <div className="grid items-center gap-12 lg:gap-16">
           <Reveal>
             <div className="mx-auto max-w-3xl text-center">
-              
-
               <span className="mt-8 inline-flex rounded-full border border-white/25 bg-white/10 px-6 py-3 text-base font-extrabold uppercase tracking-[0.28em] text-white/95 sm:text-lg">
                 Conheça a LABEA
               </span>
@@ -69,7 +67,6 @@ export function Hero() {
                         className="absolute inset-0 h-full w-full object-cover"
                       />
                       <div className="absolute inset-0 bg-gradient-to-t from-labea-ink/22 via-transparent to-transparent" />
-                     
                     </div>
 
                     <div className="bg-labea-mist p-6 text-center sm:p-8">

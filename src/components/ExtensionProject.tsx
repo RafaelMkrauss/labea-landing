@@ -83,8 +83,6 @@ export function ExtensionProject() {
                       </div>
                     ))}
                   </div>
-
-                  
                 </div>
               </div>
             </div>

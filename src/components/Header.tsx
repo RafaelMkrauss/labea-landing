@@ -1,8 +1,7 @@
 import { useState } from 'react'
 import { Container } from './Container'
 import { Button } from './Button'
-import { navItems } from '../data/content'
-import { sqrdLABEA } from '../data/content'
+import { navItems, labeaLogoIcon } from '../data/content'
 
 export function Header() {
   const [isOpen, setIsOpen] = useState(false)
@@ -12,12 +11,8 @@ export function Header() {
       <Container className="py-4">
         <div className="flex items-center justify-between gap-4">
           <a href="#inicio" className="flex items-center gap-3 text-labea-ink" onClick={() => setIsOpen(false)}>
-            <span className="flex h-11 w-11 items-center justify-center rounded-2xl text-base font-extrabold text-white shadow-soft">
-              <img
-                        src={sqrdLABEA}
-                        alt="Marca da LABEA com animais e bem-estar animal em destaque"
-                        
-                      />
+            <span className="flex h-11 w-11 items-center justify-center overflow-hidden rounded-2xl shadow-soft">
+              <img src={labeaLogoIcon} alt="" />
             </span>
             <span className="flex flex-col leading-tight">
               <strong className="text-sm font-extrabold uppercase tracking-[0.24em] text-labea-ink">
@@ -64,6 +59,7 @@ export function Header() {
 
         <div
           id="menu-mobile"
+          aria-hidden={!isOpen}
           className={`grid overflow-hidden transition-all duration-300 ease-out lg:hidden ${
             isOpen ? 'grid-rows-[1fr] pt-4' : 'grid-rows-[0fr]'
           }`}
@@ -75,13 +71,14 @@ export function Header() {
                   key={item.href}
                   href={item.href}
                   onClick={() => setIsOpen(false)}
+                  tabIndex={isOpen ? undefined : -1}
                   className="flex items-center justify-between rounded-2xl px-4 py-3 text-sm font-semibold text-labea-ink/80 transition hover:bg-labea-mist"
                 >
                   <span>{item.label}</span>
                   <span aria-hidden="true">↘</span>
                 </a>
               ))}
-              <Button href="#contato" variant="solid" className="w-full">
+              <Button href="#contato" variant="solid" className="w-full" tabIndex={isOpen ? undefined : -1}>
                 Fale conosco
               </Button>
             </div>

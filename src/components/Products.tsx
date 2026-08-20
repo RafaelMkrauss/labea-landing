@@ -36,7 +36,7 @@ function GalleryProductCard({ product }: { product: (typeof products)[number] })
           <button
             type="button"
             onClick={() => setSide('frente')}
-            className={`rounded-full px-4 py-2 text-xs font-extrabold uppercase tracking-[0.2em] transition ${
+            className={`rounded-full px-4 py-3 text-xs font-extrabold uppercase tracking-[0.2em] transition ${
               side === 'frente' ? 'bg-labea-sky text-white' : 'text-labea-ink/70 hover:text-labea-ink'
             }`}
           >
@@ -45,7 +45,7 @@ function GalleryProductCard({ product }: { product: (typeof products)[number] })
           <button
             type="button"
             onClick={() => setSide('verso')}
-            className={`rounded-full px-4 py-2 text-xs font-extrabold uppercase tracking-[0.2em] transition ${
+            className={`rounded-full px-4 py-3 text-xs font-extrabold uppercase tracking-[0.2em] transition ${
               side === 'verso' ? 'bg-labea-sky text-white' : 'text-labea-ink/70 hover:text-labea-ink'
             }`}
           >
@@ -113,7 +113,7 @@ function CarouselProductCard({ product }: { product: (typeof products)[number] }
           type="button"
           aria-label="Imagem anterior"
           onClick={goPrevious}
-          className="absolute left-3 top-1/2 -translate-y-1/2 rounded-full bg-white/95 p-3 text-labea-ink shadow-soft transition hover:-translate-y-1/2 hover:bg-white"
+          className="absolute left-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 text-labea-ink shadow-soft transition hover:-translate-y-1/2 hover:bg-white"
         >
           <span aria-hidden="true">‹</span>
         </button>
@@ -121,22 +121,27 @@ function CarouselProductCard({ product }: { product: (typeof products)[number] }
           type="button"
           aria-label="Próxima imagem"
           onClick={goNext}
-          className="absolute right-3 top-1/2 -translate-y-1/2 rounded-full bg-white/95 p-3 text-labea-ink shadow-soft transition hover:-translate-y-1/2 hover:bg-white"
+          className="absolute right-3 top-1/2 flex h-11 w-11 -translate-y-1/2 items-center justify-center rounded-full bg-white/95 text-labea-ink shadow-soft transition hover:-translate-y-1/2 hover:bg-white"
         >
           <span aria-hidden="true">›</span>
         </button>
 
-        <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-2 rounded-full bg-white/92 px-3 py-2 shadow-soft backdrop-blur">
+        <div className="absolute bottom-4 left-1/2 flex -translate-x-1/2 items-center gap-1 rounded-full bg-white/92 px-2 py-1 shadow-soft backdrop-blur">
           {images.map((_, dotIndex) => (
             <button
               key={dotIndex}
               type="button"
               aria-label={`Ver imagem ${dotIndex + 1}`}
               onClick={() => setIndex(dotIndex)}
-              className={`h-2.5 w-2.5 rounded-full transition ${
-                dotIndex === index ? 'bg-labea-sky' : 'bg-labea-ink/20 hover:bg-labea-ink/35'
-              }`}
-            />
+              className="flex h-6 w-6 items-center justify-center rounded-full transition"
+            >
+              <span
+                aria-hidden="true"
+                className={`h-2.5 w-2.5 rounded-full transition ${
+                  dotIndex === index ? 'bg-labea-sky' : 'bg-labea-ink/20 hover:bg-labea-ink/35'
+                }`}
+              />
+            </button>
           ))}
         </div>
       </div>

@@ -3,6 +3,7 @@ import { Reveal } from './Reveal'
 import { SectionHeading } from './SectionHeading'
 import { aboutPillars } from '../data/content'
 import LABEAteam from '../data/LABEAteam.jpg'
+
 export function About() {
   return (
     <section id="sobre" className="scroll-mt-24 py-20 sm:py-24 lg:py-32">
@@ -38,12 +39,11 @@ export function About() {
               <div className="flex flex-col">
                 <div className="relative aspect-[4/3] overflow-hidden bg-labea-mist lg:aspect-auto lg:min-h-[24rem]">
                   <img
-                    src= {LABEAteam}
-                    alt="Profissional de medicina veterinária com animal de companhia em atendimento"
+                    src={LABEAteam}
+                    alt="Integrantes da LABEA, com as camisetas azuis da liga, lado a lado em área externa do campus universitário"
                     className="absolute inset-0 h-full w-full object-cover"
                   />
                   <div className="absolute inset-0 bg-gradient-to-t from-labea-ink/30 via-transparent to-transparent" />
-                  
                 </div>
 
                 <div className="bg-labea-mist p-6 text-center sm:p-8">

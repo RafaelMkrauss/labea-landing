@@ -11,12 +11,7 @@ export function Sponsors() {
       <Container>
         <div className="space-y-10">
           <Reveal>
-            <SectionHeading
-              eyebrow="Parceiros"
-              align="center"
-              title="Nossos parceiros"
-              description=""
-            />
+            <SectionHeading eyebrow="Parceiros" align="center" title="Nossos parceiros" />
           </Reveal>
 
           <div className="mx-auto grid max-w-5xl gap-6 lg:grid-cols-2 items-stretch">

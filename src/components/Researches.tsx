@@ -11,8 +11,6 @@ export function Researches() {
         <Reveal>
           <div className="grid items-stretch gap-8 overflow-hidden rounded-[2.25rem] border border-labea-ink/8  shadow-card lg:grid-cols-[1.05fr_0.95fr]">
             <div className="bg-gradient-to-b from-labea-mist to-white px-6 py-10 text-center sm:px-8 sm:py-12 lg:px-10 lg:text-left">
-              
-
               <div className="mt-6">
                 <SectionHeading
                   eyebrow="LABEA em pesquisa"
@@ -62,8 +60,6 @@ export function Researches() {
                     </div>
                   ))}
                 </div>
-
-                
               </div>
             </div>
           </div>
