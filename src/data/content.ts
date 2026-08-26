@@ -99,13 +99,13 @@ export const products: Product[] = [
 
 export const sponsors: Sponsor[] = [
   {
-    name: 'Ateliê RYKA confecções',
+    name: 'Ateliê RYKA',
     image: parceriaRyka,
     instagramUrl: 'https://www.instagram.com/atelie_ryka_confeccoes',
     status: 'active',
   },
   {
-    name: 'VETEX Laboratório Veterinário',
+    name: 'VETEX',
     image: vetexlogo,
     instagramUrl: 'https://www.instagram.com/vetexlab?igsh=eWlvbDUxd2wyMjRv',
     status: 'active',
