@@ -12,6 +12,7 @@ import bottomSeven from './1786904660437.jpg'
 import imagempata from './pataproduto.jpg'
 import parceriaRyka from './parceiraRyka.jpg'
 import vetexlogo from './vetexlogo.jpg'
+import konigLogo from './konig.jpg'
 
 export type NavItem = {
   label: string
@@ -107,6 +108,12 @@ export const sponsors: Sponsor[] = [
     name: 'VETEX Laboratório Veterinário',
     image: vetexlogo,
     instagramUrl: 'https://www.instagram.com/vetexlab?igsh=eWlvbDUxd2wyMjRv',
+    status: 'active',
+  },
+  {
+    name: 'König',
+    image: konigLogo,
+    instagramUrl: 'https://www.instagram.com/konigbrasil',
     status: 'active',
   },
 ]

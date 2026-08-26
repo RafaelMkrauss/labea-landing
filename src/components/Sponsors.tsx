@@ -14,7 +14,7 @@ export function Sponsors() {
             <SectionHeading eyebrow="Parceiros" align="center" title="Nossos parceiros" />
           </Reveal>
 
-          <div className="mx-auto grid max-w-5xl gap-6 lg:grid-cols-2 items-stretch">
+          <div className="mx-auto grid max-w-5xl items-stretch gap-6 md:grid-cols-2 lg:grid-cols-3">
             {sponsors.map((sponsor, index) => (
               <Reveal key={sponsor.name} delay={index * 80}>
                 {sponsor.status === 'active' ? (
